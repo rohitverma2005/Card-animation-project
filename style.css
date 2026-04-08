@@ -142,7 +142,7 @@ body{
         width:650px;
 
     }
-     #child-1 img , #child-2 img , #child-3 img, #child-4 img , #child-5 img    {
+     #child-1 img , #child-2 img , #child-3 img, #child-4 img , #child-5 img{
         width: 100%;
         object-fit: cover;
         
@@ -150,6 +150,6 @@ body{
     .foot{
         display: flex;
         flex-direction: column;
-        margin-left: 230px;       
+        margin-left: 230px; 
     }
 }
